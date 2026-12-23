@@ -1,0 +1,56 @@
+.layout {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "main main"
+    "aside aside"
+    "footer footer";
+  grid-template-columns: 1fr 260px;
+  gap: 16px;
+}
+
+.header {
+  grid-area: header;
+  padding: 20px 24px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+}
+
+.main {
+  grid-area: main;
+  padding: 20px 24px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+}
+
+.aside {
+  grid-area: aside;
+  padding: 20px 24px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+}
+
+.footer {
+  grid-area: footer;
+  text-align:center;
+  padding: 10px 24px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+.gallery .featured {
+  grid-column: span 2;
+}
