@@ -9,6 +9,22 @@
   gap: 16px;
 }
 
+nav a {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  color: #1f2937;
+  text-decoration: none;
+  font-weight: 500;
+  border-radius: 6px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+nav a:hover {
+  background-color: #f3f4f6;
+  color: #111827;
+}
+
+
 .header {
   grid-area: header;
   padding: 20px 24px;
